@@ -1,0 +1,11 @@
+venv/
+BE/venv/
+env/
+
+
+*.safetensors
+*.bin
+
+__pycache__/
+*.pyc
+*.pyo
