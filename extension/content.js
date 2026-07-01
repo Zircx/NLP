@@ -1,4 +1,3 @@
-// Tunggu komentar muncul di halaman
 const BASE_URL = 'http://127.0.0.1:8000';
 
 // Warna per label
@@ -44,7 +43,7 @@ async function cekKomentar(elKomentar) {
             container.style.borderRadius    = '4px';
             container.style.marginBottom    = '4px';
 
-            // Hapus badge lama kalau ada
+            
             const badgeLama = container.querySelector('.ainya-badge');
             if (badgeLama) badgeLama.remove();
 
@@ -91,4 +90,4 @@ observer.observe(document.body, {
     subtree  : true
 });
 
-console.log('✅ AINYA Extension aktif!');
+console.log('AINYA Extension aktif!');
