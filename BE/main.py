@@ -17,7 +17,6 @@ model      = AutoModelForSequenceClassification.from_pretrained(MODEL_PATH)
 device     = torch.device('cpu')
 model.to(device)
 model.eval()
-print("✅ Model berhasil diload!")
 
 # =====================
 # FASTAPI APP
@@ -26,7 +25,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],   # izinkan semua origin (termasuk extension)
+    allow_origins=["*"],   
     allow_methods=["*"],
     allow_headers=["*"],
 )
